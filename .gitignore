@@ -1,0 +1,15 @@
+# Wirtualne środowiska
+venv/
+venv_wsl/
+env/
+
+# Pliki bazy danych i logi Airflow
+airflow.db
+logs/
+
+# Pliki tymczasowe Pythona
+__pycache__/
+*.pyc
+
+# Opcjonalnie: Ignorowanie ciężkich modeli, jeśli GitHub odrzuca duże pliki (powyżej 100MB)
+# models/*.pkl
